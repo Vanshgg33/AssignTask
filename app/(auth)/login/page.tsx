@@ -1,5 +1,7 @@
 'use client'
 
+export const dynamic = 'force-dynamic'
+
 import { useActionState, Suspense } from 'react'
 import { useFormStatus } from 'react-dom'
 import Link from 'next/link'
